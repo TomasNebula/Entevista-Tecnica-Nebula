@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>JavaScript Sandbox</title>
+    <meta charset="UTF-8" />
+  </head>
+
+  <body>
+    <h1>Encripta!</h1>
+    <p>
+      El objetivo es crear un algoritmo capaz de generar mensajes secretos que
+      puedan ser descifrados posteriormente.
+    </p>
+    <p>
+      Recibirás una cadena de texto (string) que contiene palabras separadas por
+      espacios.
+    </p>
+    <p>
+      Reglas de Encriptación: Debes procesar y transformar cada palabra del
+      mensaje siguiendo estrictamente estas tres reglas:
+    </p>
+
+    <ul>
+      <li>
+        Conversión ASCII: La primera letra de la palabra debe convertirse a su
+        código ASCII numérico.
+      </li>
+      <li>
+        Intercambio: La segunda letra de la palabra debe intercambiarse con la
+        última letra.
+      </li>
+      <li>
+        Simplicidad: Se garantiza que la entrada no contiene caracteres
+        especiales, solo letras y espacios.
+      </li>
+    </ul>
+
+    <p>Ejemplos:</p>
+    <p class="examples">"Hello" == "72olle"</p>
+    <p class="examples">"good" == "103doo"</p>
+    <p class="examples">"hello world" == "104olle 119drlo"</p>
+
+    <span>Texto a encriptar:</span>
+    <input data-reto />
+    <br />
+    <span>Texto encriptado:</span>
+    <span data-res> </span>
+
+    <script src="./index.mjs" type="module"></script>
+  </body>
+</html>
