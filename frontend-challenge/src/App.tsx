@@ -11,7 +11,7 @@ export default function App() {
         <li>Fetch data for "People" (Characters).</li>
         <li>Display the characters in a grid of cards ("tarjeticas").</li>
         <li>Each card should show at least: Name, Height, Mass.</li>
-        <li>Style the application using CSS or your preferred method.</li>
+        <li>Css: Vas a generar cartas que se ajusten al tamaño que ocupa su contenido. Estas deben tener un fondo color blanco, 10px de curvatura en las esquinas y una sombra paralela para que se puedan visibilizar  Debes lograr hacer que las cartas tengan dos contenedores internos separados verticalmente por 16px.  En el primer contenedor Pondrás el nombre del personaje en bold y en negro y justo debajo su género en negro al 50% de opacidad.En el segundo contenedor pondrás los datos generales del personaje usando clave y valor, ejemplo: Heitgh: 172</li>
         <li>(Optional) Handle loading states and errors.</li>
       </ul>
 
